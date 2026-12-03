@@ -1,0 +1,137 @@
+# CIS 710 Data Science for CIS
+## Final Exam Review and Question List — Fall 2026
+
+Review Chapters 8–14 of *Data Science Foundations with Python* in zyBooks (`UWPCIS710ChenFall2026`). The questions below are practice examples. Study the related concepts and practice explaining your reasoning, since the actual exam questions may differ.
+
+## Part I — Concept Review
+
+### Chapter 8 — Evaluating Model Performance
+
+- Explain underfitting, overfitting, bias, and variance. Use training and validation results to identify likely problems.
+- Explain how training, validation, and test sets are used. Describe how k-fold cross-validation differs from bootstrap sampling, and identify out-of-bag observations.
+- Interpret regression errors, classification log-loss, and confusion-matrix metrics. Explain how to compare models using an appropriate metric.
+
+**Review materials:** Sections 8.1–8.8 and labs 8.11–8.13.
+
+### Chapter 9 — Supervised Learning
+
+- Identify regression and classification tasks from the target variable.
+- Explain how k-nearest neighbors makes classification and regression predictions and why feature scaling matters.
+- Explain the role of priors, conditional probabilities, and smoothing in Naive Bayes. Interpret the margin, support vectors, and kernels in an SVM.
+
+**Review materials:** Sections 9.1–9.4 and labs 9.7–9.9.
+
+### Chapter 10 — Unsupervised Learning
+
+- Explain how k-means assigns points and updates centroids. Interpret a hierarchical clustering dendrogram and compare linkage rules.
+- Explain how DBSCAN uses `eps` and `min_samples` to identify dense regions and noise.
+- Explain what factor loadings and communalities describe. Interpret explained variance in PCA and use it to choose how many components to retain.
+
+**Review materials:** Sections 10.1–10.6 and labs 10.9–10.11.
+
+### Chapter 11 — Decision Trees
+
+- Trace a record through a tree to a leaf and interpret the prediction for a classification or regression task.
+- Calculate Gini impurity and compare candidate splits using child impurities weighted by sample count.
+- Explain how random forests create different trees and how they combine the trees’ predictions.
+
+**Review materials:** Sections 11.1–11.4 and labs 11.6–11.8.
+
+### Chapter 12 — Artificial Neural Networks
+
+- Calculate a neuron’s weighted sum, including its bias, and apply an activation function.
+- Explain what nonlinear activations and hidden layers allow a network to learn. Distinguish the forward pass from backpropagation.
+- Interpret training and validation loss and explain what the output layer represents for a given task.
+
+**Review materials:** Sections 12.1–12.4 and labs 12.6–12.7.
+
+### Chapter 13 — Ensemble Techniques
+
+- Compare how bagging, boosting, and stacking train and combine base models.
+- Explain bootstrap sampling in bagging, changes in training weights in AdaBoost, and the role of the meta-model in stacking.
+
+**Review materials:** Sections 13.1–13.4 and labs 13.6–13.7.
+
+### Chapter 14 — Artificial Intelligence
+
+- Relate machine learning to AI and distinguish computer vision from natural language processing tasks.
+- Explain the role of convolution, pooling, and flattening in the image-classification pipeline. Identify what the flattened vector represents and what the output layer predicts.
+- Explain a risk of generative AI, such as fabricated claims or biased outputs. Write a prompt that states the task, the source to use, and how to handle missing information.
+
+**Review materials:** Sections 14.1–14.7, including the CNN participation activity in Section 14.3.
+
+## Part II — Representative Problem-Solving Questions
+
+### 1. Model evaluation — Compare classifiers
+
+On the same test set, Model A has 36 true positives, 12 false positives, 4 false negatives, and 48 true negatives. Model B has 32 true positives, 4 false positives, 8 false negatives, and 56 true negatives.
+
+- Compute positive-class precision and recall for both models.
+- Which model would you favor if false alarms were especially costly? Explain using the metrics.
+- Explain which data split you would use to tune a decision threshold before reporting test performance.
+
+**Review materials:** Sections 8.2, 8.5, and 8.8, plus Lab 8.13.
+
+### 2. Supervised learning — kNN regression
+
+Three homes are located 1, 3, and 5 km from the target home. Their sale prices are $220,000, $280,000, and $340,000, respectively. Assume distance is the only criterion for selecting neighbors and all selected neighbors receive equal weight.
+
+- Predict the target home’s price with `k = 2` and `k = 3`.
+- Explain why the prediction changes when `k` changes.
+- If floor area and age were added as features, explain why checking their scales would matter.
+
+**Review materials:** Section 9.2 and Lab 9.8.
+
+### 3. Unsupervised learning — PCA
+
+Four principal components explain 46%, 27%, 17%, and 10% of the total variance, respectively.
+
+- Calculate the cumulative explained variance after the first two and first three components.
+- What is the smallest number of components needed to retain at least 85% of the variance?
+- Explain what information is lost when you retain only those components.
+
+**Review materials:** Section 10.6 and Lab 10.10.
+
+### 4. Decision trees — Compare candidate splits
+
+At one node there are eight positive and eight negative observations. Split A produces children with class counts (7 positive, 1 negative) and (1 positive, 7 negative). Split B produces children with counts (6 positive, 2 negative) and (2 positive, 6 negative).
+
+- Compute the Gini impurity of each child.
+- Compute the weighted child impurity for each split.
+- Choose the split that produces purer children on average and justify your choice.
+
+**Review materials:** Section 11.3 and Lab 11.7.
+
+### 5. Neural networks — Trace a forward pass
+
+A hidden layer receives inputs 2 and 1. Its first neuron has weights (1, −1), bias 0, and ReLU activation. Its second neuron has weights (−1, 2), bias −1, and ReLU activation. The output neuron has weights (2, 1) and bias 0.5. Use an identity activation at the output.
+
+- Compute the weighted sum and activation output for each hidden neuron.
+- Use the two hidden activations to compute the final output.
+- Explain what would change in the interpretation if this were a binary classifier with a sigmoid output.
+
+**Review materials:** Sections 12.2–12.4 and Lab 12.7.
+
+### 6. Ensemble methods — Combine predictions
+
+Three classifiers predict the labels `A`, `B`, and `A` for the same observation.
+
+- Give the unweighted majority-vote prediction.
+- If their voting weights are 0.2, 0.6, and 0.2, give the weighted-vote prediction.
+- Explain how stacking would use these base-model predictions to produce a final prediction.
+
+**Review materials:** Sections 13.1–13.4.
+
+### 7. Artificial intelligence — CNN features and responsible use
+
+An image classifier produces three pooled feature maps, each of size 4 × 4, before a dense layer.
+
+- How many values are in the flattened vector?
+- Explain what the values represent and how the dense layer uses them.
+- If this system performs well overall but poorly on a particular group of images, describe one evaluation step you would take before using it.
+
+**Review materials:** Sections 14.3 and 14.5.
+
+## Preparation
+
+Work through the relevant zyBooks participation activities, challenge activities, and labs. For calculation questions, show the formula, substitute the values, and interpret the result. For model comparisons, explain why your choice fits the data and the goal.
