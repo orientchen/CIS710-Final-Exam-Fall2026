@@ -294,6 +294,23 @@ CART chooses the **115 mm split** because it has lower weighted Gini impurity. T
 
 **Review materials:** Sections 13.1–13.4 and labs 13.6–13.7.
 
+### Practice question — One round of AdaBoost
+
+A classifier predicts whether a flight will be delayed. The four training flights start with equal weights of `1/4`. The first classifier makes these predictions.
+
+| Flight | Actual result | Predicted result |
+| --- | --- | --- |
+| A | On time | On time |
+| B | Delayed | On time |
+| C | Delayed | Delayed |
+| D | On time | On time |
+
+1. Which flight was misclassified? Find the classifier’s weighted error by adding the starting weights of the misclassified flights.
+2. For this round, the AdaBoost update gives the misclassified flight three times the weight of each correctly classified flight. Start with relative weights of 3 and 1, respectively. Normalize the four weights so they sum to 1.
+3. Which flight will have the greatest influence when training the next classifier? Explain why AdaBoost changes its weight.
+
+**Review material:** [zyBooks Section 13.2 — Boosting](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/13/section/2), especially **Algorithm 13.2.1** and **Participation Activity 13.2.3**.
+
 ### Chapter 14 — Artificial Intelligence
 
 - Relate machine learning to AI and distinguish computer vision from natural language processing tasks.
