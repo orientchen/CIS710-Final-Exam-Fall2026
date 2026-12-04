@@ -95,6 +95,16 @@ A new post contains the single word `tickets`.
 2. Calculate the conditional probability of `tickets` for each class.
 3. For each class, multiply its prior by its conditional probability. Which author does Naive Bayes predict?
 
+**Worked solution**
+
+| Calculation | President | Staff |
+| --- | ---: | ---: |
+| Prior probability | 6/10 = 0.60 | 4/10 = 0.40 |
+| Conditional probability of `tickets` | 2/20 = 0.10 | 4/10 = 0.40 |
+| Class score (prior × conditional probability) | 0.60 × 0.10 = **0.06** | 0.40 × 0.40 = **0.16** |
+
+Naive Bayes predicts **staff** because 0.16 is greater than 0.06. The president has the higher prior, but `tickets` occurs more often among staff word tokens, which gives staff the higher score.
+
 **Review material:** [zyBooks Section 9.3 — Naive Bayes](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/3).
 
 ### Chapter 10 — Unsupervised Learning
