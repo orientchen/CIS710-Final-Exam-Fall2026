@@ -85,6 +85,25 @@ A new dry bean has a perimeter of 100 mm. Use absolute difference in perimeter a
 
 **Review material:** [zyBooks Section 9.2 — k-nearest neighbors](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/2), especially Algorithms **9.2.1** and **9.2.2**.
 
+### Practice question — Naive Bayes and Laplace smoothing
+
+A club account publishes posts written by either the club president or a staff member. Of 10 training posts, 6 were written by the president and 4 by staff. The classifier uses the three-word vocabulary below. The counts are total word occurrences in each class.
+
+| Word | President | Staff |
+| --- | ---: | ---: |
+| tickets | 0 | 4 |
+| meeting | 8 | 1 |
+| event | 12 | 5 |
+| **Total** | **20** | **10** |
+
+A new post contains one occurrence of `tickets` and one occurrence of `meeting`.
+
+1. Calculate the prior probability of each author class. Explain what a prior represents before you read the new post.
+2. Without smoothing, calculate the conditional probability of each word given each class. Which class receives a score of zero, and why?
+3. Apply add-one Laplace smoothing to the word counts. For each class and word, use `(word count + 1) / (total word count for the class + vocabulary size)`. Multiply the two smoothed word probabilities by the class prior to score each class. Which class has the higher score?
+
+**Review material:** [zyBooks Section 9.3 — Naive Bayes](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/3), especially Participation Activities **9.3.7** and **9.3.8** for Laplace smoothing.
+
 ### Chapter 10 — Unsupervised Learning
 
 - Explain how k-means assigns points and updates centroids. Interpret a hierarchical clustering dendrogram and compare linkage rules.
