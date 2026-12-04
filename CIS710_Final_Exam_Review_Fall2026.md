@@ -264,6 +264,16 @@ CART chooses the **115 mm split** because it has lower weighted Gini impurity. T
 
 **Review materials:** Sections 12.1–12.4 and labs 12.6–12.7.
 
+### Practice question — From inputs to a neural network prediction
+
+**A. Single perceptron.** An AND perceptron has weights `w1 = 1` and `w2 = 1`, and bias `b = −1.5`. Compute `z = w1 × x1 + w2 × x2 + b`. The output is 1 if `z ≥ 0` and 0 otherwise. For each input, `(1, 0)` and `(1, 1)`, give the weighted sum and the predicted output.
+
+**B. Network with a hidden layer.** For one input to an XOR network, the two hidden neurons have already produced activations of `1` and `0`. Those activations feed an output neuron with weights `1` and `−1`, bias `−0.5`, and the same threshold rule as in Part A. Calculate the output neuron’s weighted sum and prediction.
+
+**C. Explain the two passes.** In one or two sentences, explain what a forward pass computes and what backpropagation computes to help train the network. No weight updates or derivatives are required.
+
+**Review materials:** [AND perceptron example](https://github.com/orientchen/Data-Science-notes/blob/main/Perceptron_AND_Gate_Training_Explained.md) and [XOR forward propagation and backpropagation example](https://github.com/orientchen/Data-Science-notes/blob/main/Forward_Backpropagation_XOR_Worked_Example.md).
+
 ### Chapter 13 — Ensemble Techniques
 
 - Compare how bagging, boosting, and stacking train and combine base models.
