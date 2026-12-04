@@ -3,7 +3,7 @@
 
 Review Chapters 8–14 of *Data Science Foundations with Python* in zyBooks (`UWPCIS710ChenFall2026`). The questions below are practice examples. Study the related concepts and practice explaining your reasoning, since the actual exam questions may differ.
 
-## Part I — Concept Review
+## Review Topics and Practice Questions
 
 ### Chapter 8 — Evaluating Model Performance
 
