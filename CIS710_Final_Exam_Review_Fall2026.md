@@ -115,6 +115,17 @@ Naive Bayes predicts **staff** because 0.16 is greater than 0.06. The president 
 
 **Review materials:** Sections 10.1–10.6 and labs 10.9–10.11.
 
+### Practice question — k-means assignments and centroid updates
+
+Apply k-means with `k = 2` to the five one-dimensional points `0, 1, 3, 4, 10`. The initial centroids are `0` for Cluster A and `4` for Cluster B. Use absolute difference to measure distance.
+
+1. Assign each point to its closest initial centroid. List the points in each cluster.
+2. Compute the new centroid of each cluster by averaging its assigned points.
+3. Assign the points again using the updated centroids. Which point, if any, changes clusters?
+4. Explain how you would tell whether the algorithm can stop.
+
+**Review material:** [zyBooks Section 10.2 — k-means clustering](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/2), especially Algorithm **10.2.1**.
+
 ### Chapter 11 — Decision Trees
 
 - Trace a record through a tree to a leaf and interpret the prediction for a classification or regression task.
