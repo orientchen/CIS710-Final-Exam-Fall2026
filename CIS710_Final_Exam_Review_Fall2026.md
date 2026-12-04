@@ -13,6 +13,18 @@ Review Chapters 8–14 of *Data Science Foundations with Python* in zyBooks (`UW
 
 **Review materials:** Sections 8.1–8.8 and labs 8.11–8.13.
 
+### Practice question — Underfitting and overfitting
+
+The three regression models below predict clutch size from length. Each panel shows the same training observations as black dots and one fitted model as a blue curve.
+
+![Three fitted curves on the same training data. Model A is nearly flat, Model B is a smooth arch, and Model C has multiple peaks and dips.](model-fit-practice.svg)
+
+1. Which model underfits, which overfits, and which appears to capture the overall trend? Describe one feature of each curve that supports your answer.
+2. What training and validation error pattern would you expect for the underfit model and for the overfit model? Connect underfitting to bias and overfitting to variance.
+3. Which model would you choose to predict clutch size for new observations within the plotted length range? Explain how you would use validation error to check your choice.
+
+*Illustration based on the Chapter 8 zyBooks example.*
+
 ### Chapter 9 — Supervised Learning
 
 - Identify regression and classification tasks from the target variable.
@@ -71,16 +83,6 @@ On the same test set, Model A has 36 true positives, 12 false positives, 4 false
 - Explain which data split you would use to tune a decision threshold before reporting test performance.
 
 **Review materials:** Sections 8.2, 8.5, and 8.8, plus Lab 8.13.
-
-### Additional Chapter 8 practice — Underfitting and overfitting
-
-In the zyBooks figure on model fit, the horizontal axis is length (mm) and the vertical axis is clutch size. All three regression models are fitted to the same training points. Model A is the nearly flat line on the left. Model B is the smooth arch in the middle. Model C is the curve with several sharp peaks and dips on the right.
-
-1. Identify which model underfits, which overfits, and which appears to capture the overall trend. For each model, describe one feature of its curve that supports your answer.
-2. For the underfit and overfit models, explain how you would expect training error and validation error to compare. Relate underfitting to bias and overfitting to variance.
-3. Which model would you choose to predict clutch size for a new observation within the plotted length range? Explain how you would use validation error to check your choice.
-
-**Review material:** Chapter 8 in zyBooks. Look for the three-panel figure labeled **Underfit**, **Optimal model**, and **Overfit**. Practice justifying each label from the curves.
 
 ### 2. Supervised learning — kNN regression
 
