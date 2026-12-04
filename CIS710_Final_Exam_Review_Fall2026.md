@@ -309,6 +309,20 @@ A classifier predicts whether a flight will be delayed. The four training flight
 2. For this round, the AdaBoost update gives the misclassified flight three times the weight of each correctly classified flight. Start with relative weights of 3 and 1, respectively. Normalize the four weights so they sum to 1.
 3. Which flight will have the greatest influence when training the next classifier? Explain why AdaBoost changes its weight.
 
+**Worked solution**
+
+1. **Weighted error.** Flight B was delayed, but the classifier predicted on time. It was the only misclassified flight, so the weighted error is **1/4 = 25%**.
+2. **Normalize the updated weights.** The relative weights for A, B, C, and D are `1, 3, 1, 1`. Their sum is 6, so divide each by 6.
+
+   | Flight | Relative weight | Normalized weight |
+   | --- | ---: | ---: |
+   | A | 1 | 1/6 |
+   | B | 3 | 3/6 = 1/2 |
+   | C | 1 | 1/6 |
+   | D | 1 | 1/6 |
+
+3. **Flight B has the greatest influence.** It now carries half of the total training weight, so a mistake on B counts more when fitting the next classifier.
+
 **Review material:** [zyBooks Section 13.2 — Boosting](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/13/section/2), especially **Algorithm 13.2.1** and **Participation Activity 13.2.3**.
 
 ### Chapter 14 — Artificial Intelligence
