@@ -17,7 +17,7 @@ Review Chapters 8–14 of *Data Science Foundations with Python* in zyBooks (`UW
 
 The three regression models below predict clutch size from length. Each panel shows the same training observations as black dots and one fitted model as a blue curve.
 
-![Three fitted curves on the same training data. Model A is nearly flat, Model B is a smooth arch, and Model C has multiple peaks and dips.](model-fit-practice.svg)
+<img src="model-fit-practice.svg" alt="Three fitted curves on the same training data. Model A is nearly flat, Model B is a smooth arch, and Model C has multiple peaks and dips." width="600">
 
 1. Which model underfits, which overfits, and which appears to capture the overall trend? Describe one feature of each curve that supports your answer.
 2. What training and validation error pattern would you expect for the underfit model and for the overfit model? Connect underfitting to bias and overfitting to variance.
@@ -29,7 +29,7 @@ The three regression models below predict clutch size from length. Each panel sh
 
 Each bullseye represents the true target value. Each dot represents a prediction at the same input from a model trained on a different sample. The four panels show how close the predictions are to the target on average and how much they vary across samples.
 
-![Four targets labeled A through D. A has a tight cluster above and left of the bullseye. B has widely spread dots mostly above and left of the bullseye. C has a tight cluster around the bullseye. D has widely spread dots on all sides of the bullseye.](bias-variance-practice.svg)
+<img src="bias-variance-practice.svg" alt="Four targets labeled A through D. A has a tight cluster above and left of the bullseye. B has widely spread dots mostly above and left of the bullseye. C has a tight cluster around the bullseye. D has widely spread dots on all sides of the bullseye." width="300">
 
 1. For each panel, classify bias and variance as high or low. Use the location of the center of the dots and their spread to justify your answer.
 2. Which two panels have predictions centered near the true value? Which of those two gives more consistent predictions across training samples?
