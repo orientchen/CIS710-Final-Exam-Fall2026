@@ -156,6 +156,23 @@ When `min_samples` falls to **3**, **B becomes a core point**. Its neighborhood 
 
 **Review material:** [zyBooks Section 10.4 — Detecting outliers using DBSCAN](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/4), especially Participation Activity **10.4.3 — DBSCAN terminology**.
 
+### Practice question — PCA and explained variance
+
+A researcher measures four features of rock samples. The features are standardized before PCA. The table shows how much of the total variation is retained when the researcher keeps the first one, two, three, or four principal components.
+
+| First components retained | Cumulative variance explained |
+| ---: | ---: |
+| 1 | 67% |
+| 2 | 89% |
+| 3 | 97% |
+| 4 | 100% |
+
+1. The researcher wants to retain at least **85%** of the variation while using as few components as possible. How many components should the researcher keep? Use the table to explain.
+2. A colleague says, “Keeping two components means keeping two of the four original measurements.” Is that correct? Explain what a principal component represents.
+3. If the researcher wants to show the samples on a two-dimensional scatterplot, what would go on the two axes? What information would the plot leave out?
+
+**Review material:** [zyBooks Section 10.6 — Principal component analysis](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/6), especially Participation Activities **10.6.7** and **10.6.8** on choosing how many components to retain.
+
 ### Chapter 11 — Decision Trees
 
 - Trace a record through a tree to a leaf and interpret the prediction for a classification or regression task.
