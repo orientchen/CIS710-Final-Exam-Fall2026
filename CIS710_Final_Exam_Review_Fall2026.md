@@ -110,7 +110,7 @@ Naive Bayes predicts **staff** because 0.16 is greater than 0.06. The president 
 ### Chapter 10 — Unsupervised Learning
 
 - Explain how k-means assigns points and updates centroids. Interpret a hierarchical clustering dendrogram and compare linkage rules.
-- Explain how DBSCAN uses `eps` and `min_samples` to identify dense regions and noise.
+- Explain how DBSCAN uses the **ε-neighborhood** and `min_samples` to identify dense regions and noise.
 - Explain what factor loadings and communalities describe. Interpret explained variance in PCA and use it to choose how many components to retain.
 
 **Review materials:** Sections 10.1–10.6 and labs 10.9–10.11.
@@ -128,23 +128,23 @@ Apply k-means with `k = 2` to the five one-dimensional points `0, 1, 3, 4, 10`. 
 
 ### Practice question — DBSCAN core points, border points, and outliers
 
-Eight points lie on a number line. DBSCAN uses `eps = 10` and `min_samples = 6`. A point’s neighborhood includes the point itself and every point at distance **at most** 10. Use absolute difference to measure distance.
+Eight points lie on a number line. DBSCAN uses **ε = 10** and `min_samples = 6`. A point’s **ε-neighborhood** includes the point itself and every point at distance **at most** 10. Use absolute difference to measure distance.
 
 | Point | A | D | E | F | G | H | B | C |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Position | 0 | 2 | 4 | 6 | 8 | 10 | 18 | 30 |
 
-1. List the points in the neighborhoods of A, B, and C. Give the number of points in each neighborhood.
+1. List the points in the ε-neighborhoods of A, B, and C. Give the number of points in each neighborhood.
 2. Classify A, B, and C as **core**, **border**, or **outlier (noise)**. If a point is a border point, name a core point in its neighborhood.
-3. Keep `eps = 10` and lower `min_samples` to 3. How does B’s classification change? Explain using its neighborhood count.
+3. Keep **ε = 10** and lower `min_samples` to 3. How does B’s classification change? Explain using its neighborhood count.
 
 **Worked solution**
 
-Each neighborhood extends 10 units to either side of its center. Points on the endpoints count, as does the center point itself.
+Each ε-neighborhood extends 10 units to either side of its center. Points on the endpoints count, as does the center point itself.
 
 <img src="dbscan-neighborhoods.svg" width="520" alt="Three number lines show the inclusive neighborhoods. A’s interval from −10 to 10 includes A, D, E, F, G, and H. B’s interval from 8 to 28 includes G, H, and B. C’s interval from 20 to 40 includes only C.">
 
-| Point | Neighborhood | Count | Classification when `min_samples = 6` |
+| Point | ε-neighborhood | Count | Classification when `min_samples = 6` |
 | --- | --- | ---: | --- |
 | A | A, D, E, F, G, H | 6 | **Core.** Its neighborhood meets the minimum. |
 | B | G, H, B | 3 | **Border.** Its count is below the minimum, but G is a core point within 10 units of B. |
