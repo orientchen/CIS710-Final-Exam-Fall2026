@@ -240,6 +240,20 @@ Compare two candidate root splits, **perimeter ≤ 115 mm** and **perimeter ≤ 
 2. Calculate each child’s Gini impurity using `1 − (p_Sira² + p_Cali²)`, where each proportion is calculated within that child. Then compute each split’s overall Gini impurity by weighting each child’s Gini impurity by its fraction of the six beans.
 3. Which split would CART choose? Use that split to predict the variety of a new bean with a perimeter of **128 mm**. Show which leaf it reaches.
 
+**Worked solution**
+
+| Split | Child | Beans | Sira | Cali | Gini impurity |
+| --- | --- | --- | ---: | ---: | --- |
+| 115 mm | Left | A, B | 2 | 0 | 1 − (2/2)² − (0/2)² = 0 |
+| 115 mm | Right | C, D, E, F | 1 | 3 | 1 − (1/4)² − (3/4)² = 3/8 |
+| 125 mm | Left | A, B, C | 2 | 1 | 1 − (2/3)² − (1/3)² = 4/9 |
+| 125 mm | Right | D, E, F | 1 | 2 | 1 − (1/3)² − (2/3)² = 4/9 |
+
+- **115 mm split:** (2/6) × 0 + (4/6) × (3/8) = **1/4 = 0.250**.
+- **125 mm split:** (3/6) × (4/9) + (3/6) × (4/9) = **4/9 ≈ 0.444**.
+
+CART chooses the **115 mm split** because it has lower weighted Gini impurity. The new bean’s perimeter is **128 mm**, so it goes to the right leaf. That leaf contains three Cali beans and one Sira bean, so the prediction is **Cali**.
+
 **Review material:** [zyBooks Section 11.3 — Classification trees](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/11/section/3), especially **Algorithm 11.3.1 — CART algorithm** and **Participation Activity 11.3.5 — Calculating the Gini index**.
 
 ### Chapter 12 — Artificial Neural Networks
