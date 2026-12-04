@@ -138,6 +138,22 @@ Eight points lie on a number line. DBSCAN uses `eps = 10` and `min_samples = 6`.
 2. Classify A, B, and C as **core**, **border**, or **outlier (noise)**. If a point is a border point, name a core point in its neighborhood.
 3. Keep `eps = 10` and lower `min_samples` to 3. How does B’s classification change? Explain using its neighborhood count.
 
+**Worked solution**
+
+Each neighborhood extends 10 units to either side of its center. Points on the endpoints count, as does the center point itself.
+
+<img src="dbscan-neighborhoods.svg" width="520" alt="Three number lines show the inclusive neighborhoods. A’s interval from −10 to 10 includes A, D, E, F, G, and H. B’s interval from 8 to 28 includes G, H, and B. C’s interval from 20 to 40 includes only C.">
+
+| Point | Neighborhood | Count | Classification when `min_samples = 6` |
+| --- | --- | ---: | --- |
+| A | A, D, E, F, G, H | 6 | **Core.** Its neighborhood meets the minimum. |
+| B | G, H, B | 3 | **Border.** Its count is below the minimum, but G is a core point within 10 units of B. |
+| C | C | 1 | **Outlier.** Its count is below the minimum and there is no core point within 10 units. |
+
+To verify that **G is a core point**, look at its interval from −2 to 18. It includes A, D, E, F, G, H, and B, for a count of 7. B is exactly 10 units from G, so it belongs to G’s neighborhood.
+
+When `min_samples` falls to **3**, **B becomes a core point**. Its neighborhood still contains G, H, and B, so it now meets the minimum.
+
 **Review material:** [zyBooks Section 10.4 — Detecting outliers using DBSCAN](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/4), especially Participation Activity **10.4.3 — DBSCAN terminology**.
 
 ### Chapter 11 — Decision Trees
