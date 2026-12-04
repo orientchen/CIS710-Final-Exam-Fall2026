@@ -7,7 +7,7 @@ Review Chapters 8–14 of *Data Science Foundations with Python* in zyBooks (`UW
 
 ### Chapter 8 — Evaluating Model Performance
 
-- Explain underfitting, overfitting, bias, and variance. Use training and validation results to identify likely problems.
+- Explain underfitting, overfitting, bias, and variance.
 - Explain how training, validation, and test sets are used. Describe how k-fold cross-validation differs from bootstrap sampling, and identify out-of-bag observations.
 - Interpret regression errors, classification log-loss, and confusion-matrix metrics. Explain how to compare models using an appropriate metric.
 
