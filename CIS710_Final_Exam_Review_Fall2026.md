@@ -48,7 +48,7 @@ A researcher has 60 observations for a model that predicts car insurance premium
 ### Chapter 9 — Supervised Learning
 
 - Identify regression and classification tasks from the target variable.
-- Explain how k-nearest neighbors makes classification and regression predictions and why feature scaling matters.
+- Explain how k-nearest neighbors makes classification and regression predictions.
 - Explain the role of priors, conditional probabilities, and smoothing in Naive Bayes. Interpret the margin, support vectors, and kernels in an SVM.
 
 **Review materials:** Sections 9.1–9.4 and labs 9.7–9.9.
@@ -66,6 +66,24 @@ A real estate company uses a home's floor area, age, and neighborhood to make th
 For each task, name the target variable and decide whether the task is regression or classification. Explain your choice based on what the output represents.
 
 **Review material:** [zyBooks Section 9.1](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/1), especially Participation Activities **9.1.4** and **9.1.6**.
+
+### Practice question — kNN classification and regression
+
+A new dry bean has a perimeter of 100 mm. Use absolute difference in perimeter as the distance. Use `k = 3` and give each selected neighbor equal weight.
+
+| Training bean | Perimeter (mm) | Bean variety | Convex area (mm²) |
+| --- | ---: | --- | ---: |
+| A | 92 | Seker | 540 |
+| B | 103 | Barbunya | 610 |
+| C | 99 | Seker | 570 |
+| D | 105 | Seker | 620 |
+| E | 111 | Barbunya | 700 |
+
+1. Calculate the distances and identify the three nearest neighbors.
+2. Use kNN classification to predict the new bean’s variety. Show the vote counts.
+3. Use kNN regression to predict the new bean’s convex area. Show your calculation.
+
+**Review material:** [zyBooks Section 9.2 — k-nearest neighbors](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/2), especially Algorithms **9.2.1** and **9.2.2**.
 
 ### Chapter 10 — Unsupervised Learning
 
