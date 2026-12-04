@@ -272,6 +272,19 @@ CART chooses the **115 mm split** because it has lower weighted Gini impurity. T
 
 **C. Explain the two passes.** In one or two sentences, explain what a forward pass computes and what backpropagation computes to help train the network. No weight updates or derivatives are required.
 
+**Worked solution**
+
+**A. Single perceptron.** Use the weights and bias to compute the weighted sum, then apply the threshold.
+
+| Input | Weighted sum | Predicted output |
+| --- | --- | ---: |
+| (1, 0) | 1 × 1 + 1 × 0 − 1.5 = −0.5 | 0 |
+| (1, 1) | 1 × 1 + 1 × 1 − 1.5 = 0.5 | 1 |
+
+**B. Network with a hidden layer.** Use the given hidden activations as the output neuron’s inputs. Its weighted sum is `1 × 1 + (−1) × 0 − 0.5 = 0.5`. Since the sum is at least zero, the prediction is **1**.
+
+**C. The two passes.** A forward pass computes the prediction by passing activations from the inputs through the hidden layer to the output. In a network with differentiable activations, backpropagation computes how the loss changes with each weight and bias so the training algorithm can update them.
+
 **Review materials:** [AND perceptron example](https://github.com/orientchen/Data-Science-notes/blob/main/Perceptron_AND_Gate_Training_Explained.md) and [XOR forward propagation and backpropagation example](https://github.com/orientchen/Data-Science-notes/blob/main/Forward_Backpropagation_XOR_Worked_Example.md).
 
 ### Chapter 13 — Ensemble Techniques
