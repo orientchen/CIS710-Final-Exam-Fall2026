@@ -72,6 +72,16 @@ On the same test set, Model A has 36 true positives, 12 false positives, 4 false
 
 **Review materials:** Sections 8.2, 8.5, and 8.8, plus Lab 8.13.
 
+### Additional Chapter 8 practice — Underfitting and overfitting
+
+In the zyBooks figure on model fit, the horizontal axis is length (mm) and the vertical axis is clutch size. All three regression models are fitted to the same training points. Model A is the nearly flat line on the left. Model B is the smooth arch in the middle. Model C is the curve with several sharp peaks and dips on the right.
+
+1. Identify which model underfits, which overfits, and which appears to capture the overall trend. For each model, describe one feature of its curve that supports your answer.
+2. For the underfit and overfit models, explain how you would expect training error and validation error to compare. Relate underfitting to bias and overfitting to variance.
+3. Which model would you choose to predict clutch size for a new observation within the plotted length range? Explain how you would use validation error to check your choice.
+
+**Review material:** Chapter 8 in zyBooks. Look for the three-panel figure labeled **Underfit**, **Optimal model**, and **Overfit**. Practice justifying each label from the curves.
+
 ### 2. Supervised learning — kNN regression
 
 Three homes are located 1, 3, and 5 km from the target home. Their sale prices are $220,000, $280,000, and $340,000, respectively. Assume distance is the only criterion for selecting neighbors and all selected neighbors receive equal weight.
