@@ -187,6 +187,25 @@ A researcher measures four features of rock samples. The features are standardiz
 
 **Review materials:** Sections 11.1–11.4 and labs 11.6–11.8.
 
+### Practice question — CART regression and split selection
+
+A regression tree predicts the sale price of a home. The table shows four training homes. Prices are in thousands of dollars.
+
+| Home | Floor area (sq ft) | Garage | Sale price (thousands of dollars) |
+| --- | ---: | --- | ---: |
+| A | 1,000 | Yes | 200 |
+| B | 1,200 | No | 220 |
+| C | 1,600 | Yes | 300 |
+| D | 1,800 | No | 320 |
+
+At the root node, compare two candidate splits: **floor area ≤ 1,400 sq ft versus floor area > 1,400 sq ft**, and **garage versus no garage**. Assume the tree stops after this one split.
+
+1. For each split, list the homes in each of its two regions and compute the mean sale price in each region. Use that mean as the prediction for every home in the region.
+2. For each split, calculate the total residual sum of squares (RSS). Square the difference between each home’s actual price and its region’s predicted price, then add the four squared differences.
+3. Which split would CART choose? Use the selected split to predict the sale price of a **1,500 sq ft home without a garage**. Show how the home reaches its leaf.
+
+**Review material:** [zyBooks Section 11.2 — Regression trees](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/11/section/2), especially **Algorithm 11.2.1 — CART algorithm for regression**.
+
 ### Chapter 12 — Artificial Neural Networks
 
 - Calculate a neuron’s weighted sum, including its bias, and apply an activation function.
