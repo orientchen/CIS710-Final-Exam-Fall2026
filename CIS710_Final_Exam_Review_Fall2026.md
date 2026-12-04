@@ -171,6 +171,12 @@ A researcher measures four features of rock samples. The features are standardiz
 2. A colleague says, “Keeping two components means keeping two of the four original measurements.” Is that correct? Explain what a principal component represents.
 3. If the researcher wants to show the samples on a two-dimensional scatterplot, what would go on the two axes? What information would the plot leave out?
 
+**Worked solution**
+
+1. **Keep two components.** PC1 alone retains 67%, which is below 85%. PC1 and PC2 together retain 89%, so two is the smallest number that meets the target.
+2. **A component is a weighted combination of the original standardized measurements.** Keeping two components replaces the four measurements with two component scores for each sample.
+3. **Plot the PC1 score on the horizontal axis and the PC2 score on the vertical axis.** Each point represents one rock sample. The plot captures 89% of the total variance and omits the remaining 11% represented by PC3 and PC4. Samples that differ along those omitted components can appear close together in the plot.
+
 **Review material:** [zyBooks Section 10.6 — Principal component analysis](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/6), especially Participation Activities **10.6.7** and **10.6.8** on choosing how many components to retain.
 
 ### Chapter 11 — Decision Trees
