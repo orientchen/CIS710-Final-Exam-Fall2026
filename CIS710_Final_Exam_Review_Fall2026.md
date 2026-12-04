@@ -53,6 +53,21 @@ A researcher has 60 observations for a model that predicts car insurance premium
 
 **Review materials:** Sections 9.1–9.4 and labs 9.7–9.9.
 
+### Practice question — Regression or classification?
+
+A real estate company uses a home's floor area, age, and neighborhood to make three predictions about the home.
+
+| Task | What the model predicts |
+| --- | --- |
+| A | The sale price in dollars |
+| B | Whether the home will sell within 30 days |
+| C | The home's condition, recorded as `1` for needs repairs, `2` for good, and `3` for excellent |
+
+1. For each task, name the target variable and decide whether the task is regression or classification. Explain your choice based on what the output represents.
+2. For Task C, explain why storing the condition as a number does or does not change the type of task.
+
+**Review material:** [zyBooks Section 9.1](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/9/section/1), especially Participation Activities **9.1.4** and **9.1.6**.
+
 ### Chapter 10 — Unsupervised Learning
 
 - Explain how k-means assigns points and updates centroids. Interpret a hierarchical clustering dendrogram and compare linkage rules.
