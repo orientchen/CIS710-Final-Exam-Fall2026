@@ -126,6 +126,20 @@ Apply k-means with `k = 2` to the five one-dimensional points `0, 1, 3, 4, 10`. 
 
 **Review material:** [zyBooks Section 10.2 — k-means clustering](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/2), especially Algorithm **10.2.1**.
 
+### Practice question — DBSCAN core points, border points, and outliers
+
+Eight points lie on a number line. DBSCAN uses `eps = 10` and `min_samples = 6`. A point’s neighborhood includes the point itself and every point at distance **at most** 10. Use absolute difference to measure distance.
+
+| Point | A | D | E | F | G | H | B | C |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Position | 0 | 2 | 4 | 6 | 8 | 10 | 18 | 30 |
+
+1. List the points in the neighborhoods of A, B, and C. Give the number of points in each neighborhood.
+2. Classify A, B, and C as **core**, **border**, or **outlier (noise)**. If a point is a border point, name a core point in its neighborhood.
+3. Keep `eps = 10` and lower `min_samples` to 3. How does B’s classification change? Explain using its neighborhood count.
+
+**Review material:** [zyBooks Section 10.4 — Detecting outliers using DBSCAN](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/10/section/4), especially Participation Activity **10.4.3 — DBSCAN terminology**.
+
 ### Chapter 11 — Decision Trees
 
 - Trace a record through a tree to a leaf and interpret the prediction for a classification or regression task.
