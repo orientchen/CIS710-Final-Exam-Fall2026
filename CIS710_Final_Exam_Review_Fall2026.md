@@ -35,6 +35,16 @@ Each bullseye represents the true target value. Each dot represents a prediction
 2. Which two panels have predictions centered near the true value? Which of those two gives more consistent predictions across training samples?
 3. Compare Models A and D. Which makes more consistent predictions, and which has an average prediction closer to the target? Explain why those are different properties.
 
+### Practice question — Data splits, cross-validation, and bootstrap sampling
+
+A researcher has 60 observations for a model that predicts car insurance premiums. The researcher sets aside 12 observations as a final test set.
+
+1. Explain why the 12 test observations should be set aside before fitting or tuning the model.
+2. The researcher uses **4-fold cross-validation** on the remaining 48 observations. In each round, how many observations are used to train the model and how many are used to validate it? Across the four rounds, how many times does each observation serve in validation?
+3. In a separate bootstrap example, the original observation IDs are `A, B, C, D, E, F`. One bootstrap sample is `A, A, C, D, D, F`. Identify the out-of-bag observations for this sample. Explain why some IDs appear twice and how this sampling differs from forming four folds.
+
+**Review material:** [zyBooks Section 8.2 — Training, validation, and test sets](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/8/section/2) for the role of each data split. The cross-validation and bootstrap parts extend the data-splitting example to resampling.
+
 ### Chapter 9 — Supervised Learning
 
 - Identify regression and classification tasks from the target variable.
