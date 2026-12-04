@@ -204,6 +204,21 @@ At the root node, compare two candidate splits: **floor area ≤ 1,400 sq ft ver
 2. For each split, calculate the total residual sum of squares (RSS). Square the difference between each home’s actual price and its region’s predicted price, then add the four squared differences.
 3. Which split would CART choose? Use the selected split to predict the sale price of a **1,500 sq ft home without a garage**. Show how the home reaches its leaf.
 
+**Worked solution**
+
+For each split, predict each home’s price using the mean of the training prices in its region. Prices and predictions below are in thousands of dollars.
+
+| Candidate split | Region | Homes | Mean price | Region RSS |
+| --- | --- | --- | ---: | --- |
+| Floor area | At most 1,400 sq ft | A, B | (200 + 220) / 2 = 210 | (200 − 210)² + (220 − 210)² = 200 |
+| Floor area | Over 1,400 sq ft | C, D | (300 + 320) / 2 = 310 | (300 − 310)² + (320 − 310)² = 200 |
+| Garage | Yes | A, C | (200 + 300) / 2 = 250 | (200 − 250)² + (300 − 250)² = 5,000 |
+| Garage | No | B, D | (220 + 320) / 2 = 270 | (220 − 270)² + (320 − 270)² = 5,000 |
+
+CART chooses the **floor-area split** because its total RSS is **400**, compared with **10,000** for the garage split.
+
+The new home has 1,500 sq ft, so it follows the **over 1,400 sq ft** branch and reaches the leaf with a mean of 310. The predicted sale price is **$310,000**. The selected split uses floor area, so garage status does not affect this prediction.
+
 **Review material:** [zyBooks Section 11.2 — Regression trees](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/11/section/2), especially **Algorithm 11.2.1 — CART algorithm for regression**.
 
 ### Chapter 12 — Artificial Neural Networks
