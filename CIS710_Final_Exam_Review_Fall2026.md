@@ -25,6 +25,16 @@ The three regression models below predict clutch size from length. Each panel sh
 
 *Illustration based on the Chapter 8 zyBooks example.*
 
+### Practice question — Bias and variance
+
+Each bullseye represents the true target value. Each dot represents a prediction at the same input from a model trained on a different sample. The four panels show how close the predictions are to the target on average and how much they vary across samples.
+
+![Four targets labeled A through D. A has a tight cluster above and left of the bullseye. B has widely spread dots mostly above and left of the bullseye. C has a tight cluster around the bullseye. D has widely spread dots on all sides of the bullseye.](bias-variance-practice.svg)
+
+1. For each panel, classify bias and variance as high or low. Use the location of the center of the dots and their spread to justify your answer.
+2. Which two panels have predictions centered near the true value? Which of those two gives more consistent predictions across training samples?
+3. Compare Models A and D. Which makes more consistent predictions, and which has an average prediction closer to the target? Explain why those are different properties.
+
 ### Chapter 9 — Supervised Learning
 
 - Identify regression and classification tasks from the target variable.
