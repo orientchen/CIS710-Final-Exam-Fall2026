@@ -221,6 +221,27 @@ The new home has 1,500 sq ft, so it follows the **over 1,400 sq ft** branch and 
 
 **Review material:** [zyBooks Section 11.2 — Regression trees](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/11/section/2), especially **Algorithm 11.2.1 — CART algorithm for regression**.
 
+### Practice question — CART classification and the Gini index
+
+A classification tree predicts a dry bean’s variety from its perimeter.
+
+| Bean | Perimeter (mm) | Variety |
+| --- | ---: | --- |
+| A | 100 | Sira |
+| B | 110 | Sira |
+| C | 120 | Cali |
+| D | 130 | Sira |
+| E | 140 | Cali |
+| F | 150 | Cali |
+
+Compare two candidate root splits, **perimeter ≤ 115 mm** and **perimeter ≤ 125 mm**. For each split, beans that meet the condition go to the left child and the others go to the right child. Assume the tree stops after one split and each leaf predicts its majority class.
+
+1. For each split, list the beans in each child and count how many belong to each variety.
+2. Calculate each child’s Gini impurity using `1 − (p_Sira² + p_Cali²)`, where each proportion is calculated within that child. Then compute each split’s overall Gini impurity by weighting each child’s Gini impurity by its fraction of the six beans.
+3. Which split would CART choose? Use that split to predict the variety of a new bean with a perimeter of **128 mm**. Show which leaf it reaches.
+
+**Review material:** [zyBooks Section 11.3 — Classification trees](https://learn.zybooks.com/zybook/UWPCIS710ChenFall2026/chapter/11/section/3), especially **Algorithm 11.3.1 — CART algorithm** and **Participation Activity 11.3.5 — Calculating the Gini index**.
+
 ### Chapter 12 — Artificial Neural Networks
 
 - Calculate a neuron’s weighted sum, including its bias, and apply an activation function.
